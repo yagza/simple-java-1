@@ -40,6 +40,8 @@ ingress:
       paths:
         - path: /
           pathType: Prefix
+        - path: /pso
+          pathType: Prefix
   tls: []
 
 resources: {}
@@ -79,6 +81,8 @@ env:
     value: "spring.io"
   - name: APP_HOSTS_4
     value: "wood.ru"
+  - name: APP_HOSTS_5
+    value: "yagza.mykeenetic.pro"
 
 probes:
   readiness:
