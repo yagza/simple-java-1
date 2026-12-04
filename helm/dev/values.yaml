@@ -6,7 +6,7 @@ replicaCount: 1
 image:
   repository: yagza/dns-dashboard
   pullPolicy: IfNotPresent
-  tag: "1.0.0"
+  tag: "latest"
 
 imagePullSecrets: []
 
@@ -39,8 +39,6 @@ ingress:
     - host: dns-dashboard.my.home
       paths:
         - path: /
-          pathType: Prefix
-        - path: /pso
           pathType: Prefix
   tls: []
 
